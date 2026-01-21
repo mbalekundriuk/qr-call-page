@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Call Options</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      margin: 0;
+      padding: 24px;
+      display: grid;
+      place-items: center;
+      min-height: 100vh;
+      background: #f6f7fb;
+      color: #111;
+    }
+    .card {
+      width: 100%;
+      max-width: 520px;
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.08);
+      padding: 20px;
+    }
+    h1 { margin: 0 0 8px; font-size: 22px; }
+    p { margin: 0 0 16px; line-height: 1.4; color: #444; }
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 16px 14px;
+      margin: 10px 0;
+      border-radius: 14px;
+      text-decoration: none;
+      font-weight: 650;
+      text-align: center;
+      border: 1px solid #e6e6e6;
+      background: #fff;
+      color: #111;
+      font-size: 18px;
+    }
+    .btn:active { transform: scale(0.99); }
+    .primary { background: #111; color: #fff; border-color: #111; }
+    .danger { background: #b00020; color: #fff; border-color: #b00020; }
+    .note {
+      margin-top: 14px;
+      font-size: 13px;
+      color: #666;
+    }
+    .row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    @media (max-width: 420px) {
+      .row { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>Call options</h1>
+    <p>Select an option below. Your phone will ask for confirmation before placing the call.</p>
+
+    <!-- Replace this with your number (include +44 for UK format) -->
+    <a class="btn primary" href="tel:+447700900123">Call my contact (+44 7700 900123)</a>
+
+    <div class="row">
+      <a class="btn danger" href="tel:999">Call 999</a>
+      <a class="btn danger" href="tel:112">Call 112</a>
+    </div>
+
+    <p class="note">
+      Note: Emergency calling may behave differently by device/OS. Only use 999/112 for real emergencies.
+    </p>
+  </main>
+</body>
+</html>
+
